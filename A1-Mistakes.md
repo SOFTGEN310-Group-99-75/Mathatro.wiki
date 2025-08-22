@@ -1,0 +1,1 @@
+- Not squashing pull requests when merging.
