@@ -4,6 +4,7 @@ Wiki Chapters:
 - [Project Vision](./Project-Vision)
 - [Contributors](./Contributors)
 - [A1-Mistakes](./A1-Mistakes)
+- [Using Snyk](./Using-Snyk)
 - [Refactor Details](./Refactor-Details)
 - [A2 Gained Features](./A2-Features)
 
