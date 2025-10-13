@@ -1,7 +1,6 @@
 # Mathatro – Project Wiki
 
 Wiki Chapters:
-- [Project Vision](./Project-Vision)
 - [Contributors](./Contributors)
 - [A1-Mistakes](./A1-Mistakes)
 - [A2-Mistakes](./A2-Mistakes)
