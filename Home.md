@@ -7,7 +7,7 @@ Wiki Chapters:
 - [A2-Mistakes](./A2-Mistakes)
 - [Using Snyk](./Using-Snyk)
 - [Refactor Details](./Refactor-Details)
-- [A2 Gained Features](./A2-Features)
+- [A2 Gained Features](./A2-Gained-Features)
 
 ##  About the Project
 Mathatro is an interactive math game that makes learning both fun and engaging. Whether you’re just starting with the basics or sharpening more advanced skills, Mathatro offers a playful yet challenging experience for learners of all levels. Features include:
