@@ -1,3 +1,15 @@
+## A1 contributors
+
+| Name                    | GitHub Username     | Role/Focus Area     |
+|--------------------------|--------------------|---------------------|
+| Thomas Dickson           | Hoverth            | any                 |
+| Steven Huang             | ABoCiDeErFoGe      | any                 |
+| Hunter Roberts           | hunter-roberts     | any                 |
+| bhua74                   | bhua74             | any                 |
+| Miles Makino-Torrington  | Goldenking918      | any                 |
+| Aref Osman               | aref-osman         | any                 |
+
+
 ## A2 contributors
 
 | Name          | GitHub Username | Role/Focus Area        |
