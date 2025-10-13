@@ -9,7 +9,12 @@ Wiki Chapters:
 - [A2 Gained Features](./A2-Features)
 
 ##  About the Project
-Mathatro is an interactive math game that makes learning both fun and engaging. Whether you’re just starting with the basics or sharpening more advanced skills, Mathatro offers a playful yet challenging experience for learners of all levels.
+Mathatro is an interactive math game that makes learning both fun and engaging. Whether you’re just starting with the basics or sharpening more advanced skills, Mathatro offers a playful yet challenging experience for learners of all levels. Features include:
+- Authenticated login system
+- Randomly generated, well crafted math questions
+- Easy, medium, hard difficulties
+- Instruction guide for beginners
+- Interactive UI and fun background music
 
 ##  Repository
 [GitHub Repo](https://github.com/SOFTGEN310-Group-99-75/Mathatro)
