@@ -1,0 +1,1 @@
+As of now no mistakes for A2 have been made, as all mistakes and issues from A1 were properly discussed and addressed.
