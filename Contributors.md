@@ -1,0 +1,10 @@
+## A2 contributors
+
+| Name          | GitHub Username | Role/Focus Area        |
+|---------------|-----------------|------------------------|
+| Manan Patel   | manan501        | Backend development   |
+| Nadia Askari  | nadiaaskari     | Frontend/backend       |
+| Jerry Kim     | Puthikunkim     | Frontend/backend       |
+| Rudra Patel   | hydra218        | any                    |
+| Soham Kulkarni| sohamkl         | Frotend/backend        |
+| Liam Byrne    | LiamSoftEng     | any                    |
