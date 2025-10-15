@@ -11,3 +11,15 @@
 - Delegated initial tasks
 
 ---------
+
+## Meeting - 22/09/2025 2:00-3:00pm
+**Attendees:** All team members  
+**Main points:**
+- Discussed challenges faced when setting up the project locally
+- Reviewed open issues from A1 team and prioritised work for A2
+- Discussed refactoring the codebase to improve maintainability
+- Created new issues for A2 features
+- Assigned initial work
+
+---------
+
