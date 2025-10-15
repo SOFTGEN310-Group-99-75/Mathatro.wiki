@@ -4,31 +4,15 @@
 
 ## [Manan Patel](https://github.com/mpat501)
 ### Contribute Code & Documentation
-- Wrote project description for project proposal
-- Wrote the `README.md` file
-- Created project license
-- [Completed PR #56](https://github.com/Softeng310/Lost_Found_App/pull/56)
-- [Completed PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
-- [Completed PR #36](https://github.com/Softeng310/Lost_Found_App/pull/35)
+- [Completed PR #57](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/57)
+- [Completed PR #66](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/66)
 
 ### Code Reviews
-- [Reviewed PR #57](https://github.com/Softeng310/Lost_Found_App/pull/57)
-- [Reviewed PR #50](https://github.com/Softeng310/Lost_Found_App/pull/50)
-- [Reviewed PR #48](https://github.com/Softeng310/Lost_Found_App/pull/48)
-- [Reviewed PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
-- [Reviewed PR #44](https://github.com/Softeng310/Lost_Found_App/pull/44)
-- [Reviewed PR #35](https://github.com/Softeng310/Lost_Found_App/pull/35)
+- [Reviewed PR #60](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/60)
+- [Reviewed PR #62](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/62)
 
 ### Creating a New Issue
-- [Created issue #55](https://github.com/Softeng310/Lost_Found_App/issues/55)
-
-### Approving an Issue
-- [Approved PR #57](https://github.com/Softeng310/Lost_Found_App/pull/57)
-- [Approved PR #50](https://github.com/Softeng310/Lost_Found_App/pull/50)
-- [Approved PR #48](https://github.com/Softeng310/Lost_Found_App/pull/48)
-- [Approved PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
-- [Approved PR #44](https://github.com/Softeng310/Lost_Found_App/pull/44)
-- [Approved PR #35](https://github.com/Softeng310/Lost_Found_App/pull/35)
+- *(None yet)*
 
 ---
 
@@ -149,6 +133,7 @@
 
 ## [Liam Byrne](https://github.com/lbyr117)
 ### Contribute Code & Documentation
+- Wrote the `README.md` file
 - Wrote "Key Software Functionalities" section of proposal
 - Created issue template
 - Created pull request template
