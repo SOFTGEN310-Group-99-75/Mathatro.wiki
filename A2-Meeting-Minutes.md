@@ -49,3 +49,20 @@
 
 ---------
 
+## Meeting - 6/10/2025 1:00-2:00pm
+**Attendees:** All team members  
+**Main points:**
+- Presented card functionality enhancements
+- Discussed need for authentication unit tests
+- UI/UX improvement discussed
+
+---------
+
+## Meeting - 9/10/2025 4:00-5:00pm
+**Attendees:** All team members  
+**Main points:**
+- Progress updates
+- Demo preparation discussion
+
+---------
+
