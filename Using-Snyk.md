@@ -1,5 +1,11 @@
-Snyk allows us to view potential vulnerabilities in the code, whether from dependencies or from our own code.
+## Vulnerability Analysis with Snyk
 
-To view the found vulnerabilities, go to Snyk > Projects >  SOFTGEN310-Group-99-75/JOhn-Repository > Code analysis or PhaserGame/package.json for the code or the dependencies respectively.
+We integrated Snyk into our development workflow to continuously monitor and address security vulnerabilities in our project dependencies. Snyk was configured to automatically detect new vulnerabilities as they emerge and submit pull requests for patches.
 
-If you don't have access, contact @Hoverth to give you an invitation link.
+**Configuration:**
+- Automatic vulnerability scanning enabled on the main repository
+- Configured to create individual pull requests for each vulnerability
+- Set up to monitor both new vulnerabilities and existing backlog issues
+
+**Current Status:**
+As shown in the screenshot below, our project currently has no detected vulnerabilities.
