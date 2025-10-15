@@ -32,3 +32,20 @@
 
 ---------
 
+## Meeting - 29/09/2025 5:00-6:00pm
+**Attendees:** All team members  
+**Main points:**
+- Presented progress on game functionality improvements
+- Discussed approach for objective handling feature
+
+---------
+
+## Meeting - 2/10/2025 3:30-4:30pm
+**Attendees:** All team members  
+**Main points:**
+- Test coverage improvements discussion
+- Progress update on Firebase authentication
+- Discussed timeline for remaining A2 work
+
+---------
+
