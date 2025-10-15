@@ -8,7 +8,7 @@ We completely overhauled the Mathatro game codebase to fix some major architectu
 - The game logic also needed refactoring as it was mixed right in with the UI code. The objective generation, scoring, and game state management was happening inside scene classes alongside button creation and text positioning. We separated this out into dedicated managers: GameStateManager handles the core game mechanics, GameManager coordinates everything, and the UI files just handle display.
 - We also migrated everything from JavaScript to TypeScript. This caught a number of potential bugs before they could happen and makes the code much easier to work with. The IDE can now tell you what parameters a function expects instead of you having to guess or dig through the implementation.
 
-## The Singleton Solution
+## Using the Singleton Pattern
 The original code created new instances of game state managers in every scene, which meant the different parts of the app could get out of sync. We implemented a singleton pattern for GameManager so there's one authoritative source of truth for the entire game state.
 
 ## Why This Matters
