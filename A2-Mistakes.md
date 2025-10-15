@@ -6,7 +6,7 @@
 1. PR #62 merged (authentication feature - commit a796923)
 2. PR #68 merged (UI modernization)
 3. PR #66 merged (card functionality)  
-4. PR #65 merged (authentication tests - commit f45c0cc) **without rebasing**
+4. PR #65 merged (authentication tests - commit f45c0cc) without rebasing
 
 **Resolution:** The mistake was identified after the PR had been merged. A post-merge review confirmed no actual conflicts or integration issues existed between the authentication tests and the changes from PRs #68 and #66. However, this was a clear deviation from the prescribed workflow which requires rebasing before merging.
 
