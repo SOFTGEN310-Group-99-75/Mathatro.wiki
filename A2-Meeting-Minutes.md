@@ -66,3 +66,20 @@
 
 ---------
 
+## Meeting - 13/10/2025 2:00-3:00pm
+**Attendees:** All team members  
+**Main points:**
+- Working on UI bug fixes
+- Documentation review
+- Demo preparation
+- Release planning
+---------
+
+## Meeting - 16/10/2025 10:00-11:00am
+**Attendees:** All team members  
+**Main points:**
+- Final review before submission deadline
+- Final checklist review
+- Confirmed all team members completed minimum contribution requirements
+
+---------
