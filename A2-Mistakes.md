@@ -1,4 +1,4 @@
-## Mistake #1: Pull Request Merged Without Rebasing Recent Changes
+## Mistake #1: Pull request merged without rebasing recent changes
 
 **Issue:** PR #65 (feat(auth): add unit tests for authentication) was merged without rebasing changes from two PRs (#68 and #66) that had been merged to main after PR #65 was created. This violated the workflow requirement to rebase often and update with the most recent code from the main repository before merging.
 
