@@ -23,3 +23,12 @@
 
 ---------
 
+## Meeting - 25/09/2025 12:00-1:00pm
+**Attendees:** All team members  
+**Main points:**
+- Progress update on refactoring work
+- Coordinated dependencies between issues
+- Discussed Firebase authentication implementation approach
+
+---------
+
