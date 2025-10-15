@@ -59,49 +59,22 @@
 
 ## [Jerry Kim](https://github.com/pkim777)
 ### Contribute Code & Documentation
-- Finalised tech stack for project
+- Helped resolve bugs.
+- Setup Snyk for A2.
+- Updated wiki (Refactor details, Contributions Log, Meeting Minutes etc.)
 - [Created the GitHub repository link](https://github.com/Softeng310/Lost_Found_App)
 - [Set up the GitHub issues](https://github.com/Softeng310/Lost_Found_App/issues)
-- [Completed PR #19](https://github.com/Softeng310/Lost_Found_App/pull/19)
-- [Completed PR #44](https://github.com/Softeng310/Lost_Found_App/pull/44)
-- [Completed PR #45](https://github.com/Softeng310/Lost_Found_App/pull/45)
-- [Completed PR #54](https://github.com/Softeng310/Lost_Found_App/pull/54)
-- [Completed PR #59](https://github.com/Softeng310/Lost_Found_App/pull/59)
+- [Completed PR #60](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/60)
+- [Completed PR #65](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/65)
 
-### Code Reviews
-- [Reviewed PR #28](https://github.com/Softeng310/Lost_Found_App/pull/28)
-- [Reviewed PR #29](https://github.com/Softeng310/Lost_Found_App/pull/29)
-- [Reviewed PR #30](https://github.com/Softeng310/Lost_Found_App/pull/30)
-- [Reviewed PR #31](https://github.com/Softeng310/Lost_Found_App/pull/31)
-- [Reviewed PR #48](https://github.com/Softeng310/Lost_Found_App/pull/48)
-- [Reviewed PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
-- [Reviewed PR #51](https://github.com/Softeng310/Lost_Found_App/pull/51)
-- [Reviewed PR #56](https://github.com/Softeng310/Lost_Found_App/pull/56)
-- [Reviewed PR #60](https://github.com/Softeng310/Lost_Found_App/pull/60)
+### Code Reviews and Approving Issues
+- [Reviewed and Approved PR #51](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/51)
+- [Reviewed and Approved PR #55](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/55)
+- [Reviewed and Approved PR #66](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/66)
 
 ### Creating a New Issue
-- [Created issue #1](https://github.com/Softeng310/Lost_Found_App/issues/1)
-- [Created issue #2](https://github.com/Softeng310/Lost_Found_App/issues/2)
-- [Created issue #3](https://github.com/Softeng310/Lost_Found_App/issues/3)
-- [Created issue #4](https://github.com/Softeng310/Lost_Found_App/issues/4)
-- [Created issue #5](https://github.com/Softeng310/Lost_Found_App/issues/5)
-- [Created issue #6](https://github.com/Softeng310/Lost_Found_App/issues/6)
-- [Created issue #7](https://github.com/Softeng310/Lost_Found_App/issues/7)
-- [Created issue #8](https://github.com/Softeng310/Lost_Found_App/issues/8)
-- [Created issue #9](https://github.com/Softeng310/Lost_Found_App/issues/9)
-- [Created issue #10](https://github.com/Softeng310/Lost_Found_App/issues/10)
-- [Created issue #11](https://github.com/Softeng310/Lost_Found_App/issues/11)
-- [Created issue #12](https://github.com/Softeng310/Lost_Found_App/issues/12)
-- [Created issue #13](https://github.com/Softeng310/Lost_Found_App/issues/13)
-- [Created issue #14](https://github.com/Softeng310/Lost_Found_App/issues/14)
-- [Created issue #15](https://github.com/Softeng310/Lost_Found_App/issues/15)
-- [Created issue #16](https://github.com/Softeng310/Lost_Found_App/issues/16)
-- [Created issue #32](https://github.com/Softeng310/Lost_Found_App/issues/32)
-- [Created issue #33](https://github.com/Softeng310/Lost_Found_App/issues/33)
-- [Created issue #34](https://github.com/Softeng310/Lost_Found_App/issues/34)
-- [Created issue #53](https://github.com/Softeng310/Lost_Found_App/issues/53)
-- [Created issue #58](https://github.com/Softeng310/Lost_Found_App/issues/58)
-- [Created issue #60](https://github.com/Softeng310/Lost_Found_App/issues/60)
+- [Created issue #64](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/64)
+- [Created issue #58](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/58)
 ---
 
 ## [Rudra Patel](https://github.com/rpat943)
@@ -112,7 +85,7 @@
 - [Completed PR #17](https://github.com/Softeng310/Lost_Found_App/pull/17)
 - [Completed PR #22](https://github.com/Softeng310/Lost_Found_App/pull/22)
 
-### Code Reviews
+### Code Reviews and Approving Issues
 - [Reviewed PR #19](https://github.com/Softeng310/Lost_Found_App/pull/19)
 - [Reviewed PR #28](https://github.com/Softeng310/Lost_Found_App/pull/28)
 - [Reviewed PR #36](https://github.com/Softeng310/Lost_Found_App/pull/36)
