@@ -134,24 +134,18 @@
 ## [Liam Byrne](https://github.com/lbyr117)
 ### Contribute Code & Documentation
 - Wrote the `README.md` file
-- Wrote "Key Software Functionalities" section of proposal
-- Created issue template
 - Created pull request template
-- Created Nav bar and page footer
-- Created parent layout for all web pages to include footer/navbar
+- UI scaling and bugfixes
 
 ### Code Reviews
-- [Reviewed PR #26](https://github.com/Softeng310/Lost_Found_App/pull/26)
-- [Approved PR #19](https://github.com/Softeng310/Lost_Found_App/pull/19)
-- [Approved PR #35](https://github.com/Softeng310/Lost_Found_App/pull/35)
-- [Approved PR #36](https://github.com/Softeng310/Lost_Found_App/pull/36)
+- [Approved PR #68](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/68)
 
 ### Creating a New Issue
-- [Created PR #31](https://github.com/Softeng310/Lost_Found_App/pull/31)
-- [Created PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
-- [Created PR #51](https://github.com/Softeng310/Lost_Found_App/pull/51)
+- [Created Issue #56](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/56)
+- [Created Issue #69](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/69)
+- [Created Issue #71](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/71)
+- [Created PR #70](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/70)
+- [Created PR #72](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/72)
 
 ### Approving an Issue
-- [Approved PR #19](https://github.com/Softeng310/Lost_Found_App/pull/19)
-- [Approved PR #35](https://github.com/Softeng310/Lost_Found_App/pull/35)
-- [Approved PR #36](https://github.com/Softeng310/Lost_Found_App/pull/36)
+- [Approved PR #68](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/68)
