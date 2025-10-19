@@ -87,6 +87,8 @@
 ### Contribute Code & Documentation
 - Refactored code to get rid of duplicate code and have a modular architecture
 - Implemented a major UI overhaul to improve the overall look and feel of the application
+- https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/51
+- https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/68
 
 ### Code Reviews
 - https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/75
