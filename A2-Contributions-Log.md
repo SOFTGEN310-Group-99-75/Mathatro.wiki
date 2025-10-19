@@ -61,25 +61,24 @@
 
 ## [Rudra Patel](https://github.com/rpat943)
 ### Contribute Code & Documentation
-- Wrote the completed team agreement for the project
-- Completed the Code of Conduct and Contribution Guidelines
-- [Completed PR #8](https://github.com/Softeng310/Lost_Found_App/pull/8)
-- [Completed PR #17](https://github.com/Softeng310/Lost_Found_App/pull/17)
-- [Completed PR #22](https://github.com/Softeng310/Lost_Found_App/pull/22)
+- Added Firebase Authentication and User Profile Creation
+- Conducted Code Cleanup and Security Improvements
+- [Completed PR #62](https://github.com/Softeng310/Mathatro/pull/62)
+- [Completed PR #75](https://github.com/Softeng310/Mathatro/pull/75)
+
 
 ### Code Reviews and Approving Issues
-- [Reviewed PR #19](https://github.com/Softeng310/Lost_Found_App/pull/19)
-- [Reviewed PR #28](https://github.com/Softeng310/Lost_Found_App/pull/28)
-- [Reviewed PR #36](https://github.com/Softeng310/Lost_Found_App/pull/36)
-- [Reviewed PR #44](https://github.com/Softeng310/Lost_Found_App/pull/44)
-- [Reviewed PR #45](https://github.com/Softeng310/Lost_Found_App/pull/45)
-- [Reviewed PR #50](https://github.com/Softeng310/Lost_Found_App/pull/50)
-- [Reviewed PR #54](https://github.com/Softeng310/Lost_Found_App/pull/54)
+- [Reviewed PR #55](https://github.com/Softeng310/Mathatro/pull/55)
+- [Reviewed PR #57](https://github.com/Softeng310/Mathatro/pull/57)
+- [Reviewed PR #65](https://github.com/Softeng310/Mathatro/pull/65)
+- [Reviewed PR #70](https://github.com/Softeng310/Mathatro/pull/70)
+- [Reviewed PR #72](https://github.com/Softeng310/Mathatro/pull/72)
+- [Reviewed PR #77](https://github.com/Softeng310/Mathatro/pull/77)
 
 
 ### Creating a New Issue
-- [Created issue #22](https://github.com/Softeng310/Lost_Found_App/issues/22)
-- [Created issue #17](https://github.com/Softeng310/Lost_Found_App/issues/17)
+- [Created issue #61](https://github.com/Softeng310/Mathatro/issues/61)
+- [Created issue #74](https://github.com/Softeng310/Mathatro/issues/74)
 
 
 ---
