@@ -68,12 +68,12 @@
 
 
 ### Code Reviews and Approving Issues
-- [Reviewed PR #55](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/55)
-- [Reviewed PR #57](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/57)
-- [Reviewed PR #65](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/65)
-- [Reviewed PR #70](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/70)
-- [Reviewed PR #72](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/72)
-- [Reviewed PR #77](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/77)
+- [Reviewed and Approved PR #55](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/55)
+- [Reviewed and Approved PR #57](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/57)
+- [Reviewed and Approved PR #65](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/65)
+- [Reviewed and Approved PR #70](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/70)
+- [Reviewed and Approved PR #72](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/72)
+- [Reviewed and Approved PR #77](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/77)
 
 
 ### Creating a New Issue
