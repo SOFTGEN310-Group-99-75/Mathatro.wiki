@@ -5,7 +5,7 @@ Wiki Chapters:
 - [A1-Mistakes](./A1-Mistakes)
 - [A2-Mistakes](./A2-Mistakes)
 - [Using Snyk](./Using-Snyk)
-- [Refactor Details](./Refactor-Details)
+- [Refactor Details](./A2-Refactor-Details)
 - [A2 Gained Features](./A2-Gained-Features)
 
 ##  About the Project
