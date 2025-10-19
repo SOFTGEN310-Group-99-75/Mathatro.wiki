@@ -9,3 +9,4 @@ We integrated Snyk into our development workflow to continuously monitor and add
 
 **Current Status:**
 As shown in the screenshot below, our project currently has no detected vulnerabilities.
+<img width="2720" height="200" alt="image" src="https://github.com/user-attachments/assets/6cdc59bd-3f32-407f-8652-0552fc501062" />
