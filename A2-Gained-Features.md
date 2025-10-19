@@ -9,4 +9,6 @@
 - Login and authentication functionality
 - UI and design revamp on all pages
 - Multiple difficulty levels
+- Functioning health bar and game over
+- How to play instructions
 - Documentation overhaul (wiki, readme, contributing)
