@@ -86,26 +86,17 @@
 
 ## [Soham Kulkarni](https://github.com/skul970)
 ### Contribute Code & Documentation
-- Wrote "Key Software Functionalities" section of proposal
-- Set up repository project structure and package manager
-- Set up the Firestore database with multiple collections needed for the project
-- Documented the database schema
-- Set up Cloudinary database for storing images and returning public ID to be stored on Firestore
+- Refactored code to get rid of duplicate code and have a modular architecture
+- Implemented a major UI overhaul to improve the overall look and feel of the application
 
 ### Code Reviews
-- Feature/item-reporting to address issue #50
-- Add Search Functionality and Closes #45
-- Created parent layout with nav bar and footer #51
-- Updated all packages to include license and updated the readme to contain all the relavant information #56
+- Code Cleanup and Security Improvements - #74
 
-### Creating a New Issue
-- Boilerplate code for frontend and backend #28
-
-### Approving an Issue
-- Feature/item-reporting to address issue #50
-- Add Search Functionality and Closes #45
-- Created parent layout with nav bar and footer #51
-- Updated all packages to include license and updated the readme to contain all the relavant information #56
+### Issues approved
+- Prepare v1.0.0 Release Documentation #76
+- Code Cleanup and Security Improvements #74
+- UI design/overhaul #56
+- Refactoring code base #52
 
 ---
 
