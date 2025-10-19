@@ -92,7 +92,7 @@
 - Code Cleanup and Security Improvements - #74
 
 ### Issues approved
-- Prepare v1.0.0 Release Documentation #76
+- [Prepare v1.0.0 Release Documentation](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/76)
 - Code Cleanup and Security Improvements #74
 - UI design/overhaul #56
 - Refactoring code base #52
