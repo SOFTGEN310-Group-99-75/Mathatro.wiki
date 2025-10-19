@@ -45,11 +45,11 @@
 ### Contribute Code & Documentation
 - Helped resolve bugs.
 - Setup Snyk for A2.
+- Created release version and notes.
 - Updated wiki (Refactor details, Contributions Log, Meeting Minutes etc.)
-- [Created the GitHub repository link](https://github.com/Softeng310/Lost_Found_App)
-- [Set up the GitHub issues](https://github.com/Softeng310/Lost_Found_App/issues)
 - [Completed PR #60](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/60)
 - [Completed PR #65](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/65)
+- [Completed PR #77](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/77)
 
 ### Code Reviews and Approving Issues
 - [Reviewed and Approved PR #51](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/51)
@@ -57,6 +57,7 @@
 - [Reviewed and Approved PR #66](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/66)
 
 ### Creating a New Issue
+- [Created issue #76](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/76)
 - [Created issue #64](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/64)
 - [Created issue #58](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/58)
 ---
@@ -82,26 +83,6 @@
 ### Creating a New Issue
 - [Created issue #22](https://github.com/Softeng310/Lost_Found_App/issues/22)
 - [Created issue #17](https://github.com/Softeng310/Lost_Found_App/issues/17)
-
-### Approving an Issue
-- [Approved PR #19](https://github.com/Softeng310/Lost_Found_App/pull/19)
-- [Approved PR #28](https://github.com/Softeng310/Lost_Found_App/pull/28)
-- [Approved PR #29](https://github.com/Softeng310/Lost_Found_App/pull/29)
-- [Approved PR #30](https://github.com/Softeng310/Lost_Found_App/pull/30)
-- [Approved PR #31](https://github.com/Softeng310/Lost_Found_App/pull/31)
-- [Approved PR #35](https://github.com/Softeng310/Lost_Found_App/pull/35)
-- [Approved PR #36](https://github.com/Softeng310/Lost_Found_App/pull/36)
-- [Approved PR #44](https://github.com/Softeng310/Lost_Found_App/pull/44)
-- [Approved PR #45](https://github.com/Softeng310/Lost_Found_App/pull/45)
-- [Approved PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
-- [Approved PR #48](https://github.com/Softeng310/Lost_Found_App/pull/48)
-- [Approved PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
-- [Approved PR #50](https://github.com/Softeng310/Lost_Found_App/pull/50)
-- [Approved PR #51](https://github.com/Softeng310/Lost_Found_App/pull/51)
-- [Approved PR #54](https://github.com/Softeng310/Lost_Found_App/pull/54)
-- [Approved PR #56](https://github.com/Softeng310/Lost_Found_App/pull/56)
-- [Approved PR #57](https://github.com/Softeng310/Lost_Found_App/pull/57)
-- [Approved PR #59](https://github.com/Softeng310/Lost_Found_App/pull/59)
 
 
 ---
@@ -146,6 +127,3 @@
 - [Created Issue #71](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/71)
 - [Created PR #70](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/70)
 - [Created PR #72](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/72)
-
-### Approving an Issue
-- [Approved PR #68](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/68)
