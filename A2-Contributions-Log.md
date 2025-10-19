@@ -89,13 +89,13 @@
 - Implemented a major UI overhaul to improve the overall look and feel of the application
 
 ### Code Reviews
-- Code Cleanup and Security Improvements - #74
+- https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/75
 
 ### Issues approved
 - [Prepare v1.0.0 Release Documentation](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/76)
-- Code Cleanup and Security Improvements #74
-- UI design/overhaul #56
-- Refactoring code base #52
+- [Code Cleanup and Security Improvements](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/74)
+- [UI design/overhaul](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/56)
+- [Refactoring code base](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/52)
 
 ---
 
