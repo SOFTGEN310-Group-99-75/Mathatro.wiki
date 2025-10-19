@@ -25,7 +25,7 @@
 
 ### Code Reviews
 - [Reviewed PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
-- [Reviewed PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
+
 
 ### Creating a New Issue
 - *(None yet)*
