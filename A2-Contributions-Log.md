@@ -19,24 +19,21 @@
 ## [Nadia Askari](https://github.com/nask472)
 ### Contribute Code & Documentation
 - Wrote project description for project proposal
-- [Set up wiki for project](https://github.com/Softeng310/Lost_Found_App/wiki)
-- [Completed PR #50](https://github.com/Softeng310/Lost_Found_App/pull/50)
+
+- [Completed PR #73](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/73)
+- [Completed PR #55](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/55)
 
 ### Code Reviews
 - [Reviewed PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
 - [Reviewed PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
-- [Reviewed PR #56](https://github.com/Softeng310/Lost_Found_App/pull/56)
-- [Reviewed PR #30](https://github.com/Softeng310/Lost_Found_App/pull/30)
-- [Reviewed PR #57](https://github.com/Softeng310/Lost_Found_App/pull/57)
+
 ### Creating a New Issue
 - *(None yet)*
 
 ### Approving an Issue
 - [Approved PR #49](https://github.com/Softeng310/Lost_Found_App/pull/49)
 - [Approved PR #47](https://github.com/Softeng310/Lost_Found_App/pull/47)
-- [Approved PR #56](https://github.com/Softeng310/Lost_Found_App/pull/56)
-- [Approved PR #30](https://github.com/Softeng310/Lost_Found_App/pull/30)
-- [Approved PR #57](https://github.com/Softeng310/Lost_Found_App/pull/57)
+
 
 ---
 
