@@ -63,22 +63,22 @@
 ### Contribute Code & Documentation
 - Added Firebase Authentication and User Profile Creation
 - Conducted Code Cleanup and Security Improvements
-- [Completed PR #62](https://github.com/Softeng310/Mathatro/pull/62)
-- [Completed PR #75](https://github.com/Softeng310/Mathatro/pull/75)
+- [Completed PR #62](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/62)
+- [Completed PR #75](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/75)
 
 
 ### Code Reviews and Approving Issues
-- [Reviewed PR #55](https://github.com/Softeng310/Mathatro/pull/55)
-- [Reviewed PR #57](https://github.com/Softeng310/Mathatro/pull/57)
-- [Reviewed PR #65](https://github.com/Softeng310/Mathatro/pull/65)
-- [Reviewed PR #70](https://github.com/Softeng310/Mathatro/pull/70)
-- [Reviewed PR #72](https://github.com/Softeng310/Mathatro/pull/72)
-- [Reviewed PR #77](https://github.com/Softeng310/Mathatro/pull/77)
+- [Reviewed PR #55](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/55)
+- [Reviewed PR #57](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/57)
+- [Reviewed PR #65](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/65)
+- [Reviewed PR #70](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/70)
+- [Reviewed PR #72](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/72)
+- [Reviewed PR #77](https://github.com/SOFTGEN310-Group-99-75/Mathatro/pull/77)
 
 
 ### Creating a New Issue
-- [Created issue #61](https://github.com/Softeng310/Mathatro/issues/61)
-- [Created issue #74](https://github.com/Softeng310/Mathatro/issues/74)
+- [Created issue #61](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/61)
+- [Created issue #74](https://github.com/SOFTGEN310-Group-99-75/Mathatro/issues/74)
 
 
 ---
